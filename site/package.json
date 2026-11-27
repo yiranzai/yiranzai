@@ -1,0 +1,19 @@
+{
+  "name": "yiranzai-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.20",
+    "@fontsource/newsreader": "^5.0.20",
+    "astro": "^5.18.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

@@ -1,0 +1,211 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith("/") ? rawBase : `${rawBase}/`;
+const avatar = `${base}avatar.jpg`;
+const tamxxiImage = `${base}tamxxi.jpg`;
+
+const blog = "https://blog.yiranzai.cn";
+const github = "https://github.com/yiranzai";
+const tamxxi = "https://yiranzai.github.io/tamxxi/";
+const tamxxiJournal = "https://yiranzai.github.io/tamxxi/journal/";
+---
+
+<Layout
+  title="yiranzai — backend engineer in Shenzhen"
+  description="yiranzai: backend engineer at Futu in Shenzhen. PHP, Go, small tools, and a corner of the internet for things I like."
+>
+  <header class="site-header">
+    <div class="page site-header__inner">
+      <a href={base} class="wordmark" aria-label="yiranzai home">yiranzai<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#about">About</a>
+        <a href={github} target="_blank" rel="noreferrer" class="nav-external">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page hero">
+      <div>
+        <p class="eyebrow">Shenzhen, China</p>
+        <h1>I'm yiranzai<span>.</span></h1>
+        <p class="hero__lead">还原本质，保持初心。</p>
+        <p class="hero__intro">
+          Backend engineer at Futu. I write PHP and Go, build small tools, and keep a corner of
+          the internet for the things I like.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href={blog} target="_blank" rel="noreferrer">Read the blog ↗</a>
+          <a class="button button--ghost" href={github} target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero__portrait">
+        <img src={avatar} alt="yiranzai" />
+        <p>Shenzhen / UTC+8</p>
+      </div>
+    </section>
+
+    <section class="page section" id="work">
+      <p class="section__label">Selected work</p>
+      <div>
+        <h2 class="section__title">Things I build.</h2>
+        <p class="section__intro">
+          A few projects I keep coming back to. Some are tools, some are experiments, one is a
+          friend's art site.
+        </p>
+        <div class="work-grid">
+          <a class="work-card" href={tamxxi} target="_blank" rel="noreferrer">
+            <div class="work-card__art">
+              <img src={tamxxiImage} alt="TAMXXI desk illustration" />
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Art / Web</p>
+              <h3>TAMXXI</h3>
+              <p>
+                An illustrator's portfolio and shop, rebuilt with Astro and hosted on GitHub
+                Pages. I help keep the site online.
+              </p>
+              <div class="chips">
+                <span>Astro</span>
+                <span>Art</span>
+                <span>Pages</span>
+              </div>
+              <span class="work-card__link">Visit TAMXXI ↗</span>
+            </div>
+          </a>
+
+          <a
+            class="work-card"
+            href="https://github.com/yiranzai/ImmediateEarth"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="work-card__art work-card__art--earth"></div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Open source / Vue</p>
+              <h3>ImmediateEarth</h3>
+              <p>
+                A dynamic wallpaper app that turns real-time satellite imagery of Earth into a
+                desktop scene.
+              </p>
+              <div class="chips">
+                <span>Vue</span>
+                <span>Satellite</span>
+                <span>Wallpaper</span>
+              </div>
+              <span class="work-card__link">View on GitHub ↗</span>
+            </div>
+          </a>
+
+          <a
+            class="work-card"
+            href="https://github.com/yiranzai/php-dht"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="work-card__art work-card__art--dht"></div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Open source / PHP</p>
+              <h3>php-dht</h3>
+              <p>
+                A PHP distributed hash table for distributed node discovery. Small, readable,
+                and made to be understood.
+              </p>
+              <div class="chips">
+                <span>PHP</span>
+                <span>DHT</span>
+                <span>Data</span>
+              </div>
+              <span class="work-card__link">View on GitHub ↗</span>
+            </div>
+          </a>
+
+          <a
+            class="work-card"
+            href="https://github.com/yiranzai/typora-all-themes"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="work-card__art work-card__art--type"></div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Open source / CSS</p>
+              <h3>Typora themes</h3>
+              <p>
+                A small collection of Typora themes. Mostly an excuse to tune type, spacing and
+                color until the page feels right.
+              </p>
+              <div class="chips">
+                <span>CSS</span>
+                <span>Typora</span>
+                <span>Themes</span>
+              </div>
+              <span class="work-card__link">View on GitHub ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page section" id="writing">
+      <p class="section__label">Writing</p>
+      <div class="writing-panel">
+        <div>
+          <h3>Notes, mostly.</h3>
+          <p>
+            I write about code, tools and the small things I don't want to forget. Long-form
+            notes live on my blog. The TAMXXI studio journal lives on the Tamxxi site.
+          </p>
+          <div class="chips">
+            <span>Go</span>
+            <span>PHP</span>
+            <span>Tools</span>
+            <span>Life</span>
+          </div>
+        </div>
+        <div class="writing-links">
+          <a href={blog} target="_blank" rel="noreferrer">blog.yiranzai.cn ↗</a>
+          <a href={tamxxiJournal} target="_blank" rel="noreferrer">TAMXXI journal ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page section" id="about">
+      <p class="section__label">About</p>
+      <div class="about">
+        <div>
+          <p>还原本质，保持初心。</p>
+          <p>
+            I'm a backend engineer at Futu in Shenzhen. I work mostly in PHP and Go, with some
+            Rust and TypeScript on the side. I graduated from NYIST. Off screen: basketball,
+            music, films.
+          </p>
+          <p>
+            I like simple systems, readable code, and websites that feel like paper. This one is
+            built with Astro and a few small ideas.
+          </p>
+        </div>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>Shenzhen, China</dd></div>
+          <div><dt>At</dt><dd>Futu</dd></div>
+          <div><dt>Mostly</dt><dd>PHP / Go / Rust</dd></div>
+          <div><dt>School</dt><dd>NYIST</dd></div>
+          <div><dt>Elsewhere</dt><dd><a href={github} target="_blank" rel="noreferrer">GitHub ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page site-footer">
+    <span>© 2026 yiranzai</span>
+    <div class="site-footer__links">
+      <a href={github} target="_blank" rel="noreferrer">GitHub</a>
+      <a href={blog} target="_blank" rel="noreferrer">Blog</a>
+      <a href={tamxxi} target="_blank" rel="noreferrer">TAMXXI</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</Layout>
